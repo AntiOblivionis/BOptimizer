@@ -3,14 +3,14 @@ plugins {
 }
 
 android {
-    namespace 'io.github.fxxk_bilibili.nomediasession'
+    namespace 'ltd.tgwgroup.boptimizer'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'io.github.fxxk_bilibili.nomediasession'
+        applicationId 'ltd.tgwgroup.boptimizer'
         minSdk 21
         targetSdk 35
-        versionCode 3
+        versionCode 1
         versionName '1.0.0'
     }
 

@@ -1,4 +1,4 @@
--keep class io.github.fxxk_bilibili.nomediasession.hook.BiliMediaSessionBlocker {
+-keep class ltd.tgwgroup.boptimizer.hook.BiliMediaSessionBlocker {
     public <init>();
     public void handleLoadPackage(de.robv.android.xposed.callbacks.XC_LoadPackage$LoadPackageParam);
 }

@@ -1,4 +1,4 @@
-package io.github.fxxk_bilibili.nomediasession;
+package ltd.tgwgroup.boptimizer;
 
 import android.app.Activity;
 import android.content.Context;

@@ -1,4 +1,4 @@
-package io.github.fxxk_bilibili.nomediasession.hook;
+package ltd.tgwgroup.boptimizer.hook;
 
 import android.os.Debug;
 

@@ -1,9 +1,9 @@
-package io.github.fxxk_bilibili.nomediasession.hook;
+package ltd.tgwgroup.boptimizer.hook;
 
 import android.util.Log;
 
 import de.robv.android.xposed.XposedBridge;
-import io.github.fxxk_bilibili.nomediasession.BuildConfig;
+import ltd.tgwgroup.boptimizer.BuildConfig;
 
 public final class HookLogger {
     private static final String TAG = "BOptimizer";

@@ -1,4 +1,4 @@
-package io.github.fxxk_bilibili.nomediasession.hook;
+package ltd.tgwgroup.boptimizer.hook;
 
 import android.app.Notification;
 import android.media.session.MediaSession;
@@ -17,7 +17,7 @@ import de.robv.android.xposed.XSharedPreferences;
 import de.robv.android.xposed.XposedBridge;
 import de.robv.android.xposed.XposedHelpers;
 import de.robv.android.xposed.callbacks.XC_LoadPackage;
-import io.github.fxxk_bilibili.nomediasession.HookPrefs;
+import ltd.tgwgroup.boptimizer.HookPrefs;
 
 public class BiliMediaSessionBlocker implements IXposedHookLoadPackage {
     private static final Set<String> TARGET_PACKAGES = new HashSet<>(Arrays.asList(
