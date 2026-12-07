@@ -175,6 +175,7 @@ class ReadmeSyncTest(unittest.TestCase):
         self.files = {
             (sync.SOURCE, "README.md"): "# BOptimizer\r\n中文说明\r\n".encode("utf-8"),
             (sync.SOURCE, "LICENSE"): b"MIT license\n",
+            (sync.SOURCE, "SUMMARY"): "轻量级哔哩哔哩模块\n".encode("utf-8"),
             (sync.TARGET, "README.md"): b"previous README\n",
         }
         self.writes = []

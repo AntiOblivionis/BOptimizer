@@ -22,7 +22,7 @@ SIGNER_SHA256 = "b83e57d004910246aa42edf50c603ae8c2e936837c053480635e1e1120882b3
 API = "https://api.github.com"
 UPLOADS = "https://uploads.github.com"
 MAX_APK_BYTES = 256 * 1024 * 1024
-README_FILES = ("LICENSE", "README.md")
+README_FILES = ("LICENSE", "README.md", "SUMMARY")
 
 
 class GitHubError(RuntimeError):

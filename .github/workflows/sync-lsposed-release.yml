@@ -6,6 +6,7 @@ on:
     paths:
       - README.md
       - LICENSE
+      - SUMMARY
   release:
     types: [published, edited]
   workflow_dispatch:
