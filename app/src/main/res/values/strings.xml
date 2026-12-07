@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BOptimizer</string>
+    <string name="xposed_description">拦截 B 站系统媒体控制中心会话，并阻止每 10 秒扫描 /proc/pid/smaps 导致的播放卡顿掉帧。</string>
+    <string name="status_active">LSPosed 模块已激活 · 开关修改后强杀重启 B 站生效</string>
+    <string name="status_inactive">未检测到 LSPosed 激活 · 请先在 LSPosed 中启用本模块并勾选 B 站</string>
+    <string name="toggle_media_title">拦截系统媒体控制中心会话</string>
+    <string name="toggle_media_desc">阻止 B 站注册 MediaSession / MediaStyle，不再占用系统媒体卡片（不影响与其他 App 同时播放）。</string>
+    <string name="toggle_smaps_title">阻止 10 秒 smaps 监控掉帧</string>
+    <string name="toggle_smaps_desc">拦截 CpuAndMemoryMonitor 与 Debug.getMemoryInfo()，消除每 10 秒全量扫描进程内存映射导致的卡顿。</string>
+    <string name="footer_note">本模块无后台服务、无网络权限，可安全限制后台运行（请勿冻结应用包）。</string>
+    <string name="toast_restart_hint">已保存，强杀重启 B 站后生效</string>
+</resources>
