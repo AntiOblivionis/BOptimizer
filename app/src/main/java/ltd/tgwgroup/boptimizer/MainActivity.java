@@ -61,9 +61,9 @@ public class MainActivity extends Activity {
         ));
         root.addView(makeDivider());
         root.addView(makeToggleRow(
-                R.string.toggle_smaps_title,
-                R.string.toggle_smaps_desc,
-                HookPrefs.KEY_BLOCK_SMAPS_MONITOR,
+                R.string.toggle_basic_state_title,
+                R.string.toggle_basic_state_desc,
+                HookPrefs.KEY_BLOCK_BASIC_STATE,
                 true
         ));
         root.addView(makeDivider());

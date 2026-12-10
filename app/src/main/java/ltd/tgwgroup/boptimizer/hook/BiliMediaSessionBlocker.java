@@ -54,12 +54,12 @@ public class BiliMediaSessionBlocker implements IXposedHookLoadPackage {
         }
 
         boolean blockMediaSession = true;
-        boolean blockSmapsMonitor = true;
+        boolean blockBasicState = true;
         try {
             XSharedPreferences prefs = new XSharedPreferences(HookPrefs.MODULE_PACKAGE, HookPrefs.PREFS_NAME);
             prefs.reload();
             blockMediaSession = prefs.getBoolean(HookPrefs.KEY_BLOCK_MEDIA_SESSION, true);
-            blockSmapsMonitor = prefs.getBoolean(HookPrefs.KEY_BLOCK_SMAPS_MONITOR, true);
+            blockBasicState = prefs.getBoolean(HookPrefs.KEY_BLOCK_BASIC_STATE, true);
         } catch (Throwable t) {
             HookLogger.e("failed to load XSharedPreferences, using defaults (true/true)", t);
         }
@@ -67,7 +67,7 @@ public class BiliMediaSessionBlocker implements IXposedHookLoadPackage {
         HookLogger.i("loaded in package=" + lpparam.packageName
                 + ", process=" + lpparam.processName
                 + ", blockMediaSession=" + blockMediaSession
-                + ", blockSmapsMonitor=" + blockSmapsMonitor);
+                + ", blockBasicState=" + blockBasicState);
 
         if (blockMediaSession) {
             installFrameworkHooks();
@@ -75,8 +75,8 @@ public class BiliMediaSessionBlocker implements IXposedHookLoadPackage {
             installCompatMediaStyleHooks(lpparam.classLoader, lpparam.packageName, lpparam.processName);
         }
 
-        if (blockSmapsMonitor) {
-            BiliSmapsMonitorBlocker.install(lpparam);
+        if (blockBasicState) {
+            BiliBasicStateBlocker.install(lpparam);
         }
     }
 
